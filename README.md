@@ -7,12 +7,17 @@
 One image that sums up the world's news of Friday 27 November 2026: a
 one-page newspaper front sheet, dated in large type, whose lead story is
 drones blamed on Iran killing two Italian technicians at an air-defence
-station in Kuwait — with a Thanksgiving nor'easter postponing the Macy's
-parade for the first time in its 100-year history and cutting power to
-about 900,000, Asia pushing back as Washington widens its tariff net,
-10 killed in Gaza as Hamas weighs its response, seven hurt in a Bangkok
-refinery blast, and Myanmar rejecting parts of the ICJ genocide ruling,
-plus an "also today" strip and a sport line.
+station in Kuwait — a Kuwaiti and a Pakistani worker were wounded, and
+the EU urges more pressure on Iran — with a Thanksgiving nor'easter
+postponing the Macy's parade to Saturday for the first time in its
+100-year history and cutting power to about 900,000, trading partners
+rejecting Washington's case for wider tariffs, 10 killed in Gaza
+including a senior Hamas official, nine hurt in a Bangkok refinery
+blast, and the EU summit ending with no budget deal while Spain's
+de Cos is chosen to lead the ECB, plus an "also today" strip — New
+Zealand's final count leaves a hung parliament — and a sport line.
+This is the evening edition, revised once the day's later reporting
+was in.
 
 This repository is an entry to the [make.fun](https://make.fun) bounty
 [Sum up 27 November's world news in one image](https://make.fun/bounty/news-image-20261127).
